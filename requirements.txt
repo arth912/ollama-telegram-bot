@@ -1,0 +1,9 @@
+fastapi
+httpx
+markdown
+openai
+playwright
+pypdf
+redis
+uvicorn
+xhtml2pdf
